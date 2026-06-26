@@ -1,0 +1,281 @@
+:root {
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #e5eefc;
+  background: #0b1220;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at top, rgba(59, 130, 246, 0.15), transparent 35%),
+    linear-gradient(180deg, #08101c 0%, #111a2a 100%);
+}
+
+button,
+input {
+  font: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-shell {
+  width: min(1120px, calc(100% - 2rem));
+  margin: 0 auto;
+  padding: 2.5rem 0 4rem;
+}
+
+.hero {
+  margin-bottom: 2rem;
+}
+
+.hero h1 {
+  margin: 0.25rem 0 0.75rem;
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  line-height: 1.05;
+}
+
+.hero__copy {
+  max-width: 52rem;
+  margin: 0;
+  color: #bdd0f5;
+}
+
+.eyebrow {
+  margin: 0;
+  color: #8db6ff;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.checkout-layout {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: minmax(280px, 360px) minmax(0, 1fr);
+  align-items: start;
+}
+
+.checkout-flow {
+  display: grid;
+  gap: 1.5rem;
+}
+
+.panel {
+  padding: 1.5rem;
+  border: 1px solid rgba(148, 163, 184, 0.2);
+  border-radius: 20px;
+  background: rgba(15, 23, 42, 0.82);
+  box-shadow: 0 18px 45px rgba(2, 6, 23, 0.3);
+  backdrop-filter: blur(12px);
+}
+
+.panel h2 {
+  margin: 0.35rem 0 0;
+  font-size: 1.35rem;
+}
+
+.panel p {
+  margin: 0;
+}
+
+.panel--success {
+  border-color: rgba(74, 222, 128, 0.45);
+  background: rgba(6, 44, 26, 0.72);
+}
+
+.panel--danger {
+  border-color: rgba(248, 113, 113, 0.45);
+  background: rgba(66, 17, 26, 0.76);
+}
+
+.panel__header {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  align-items: flex-start;
+}
+
+.panel__meta {
+  color: #bdd0f5;
+}
+
+.book-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1rem;
+  display: grid;
+  gap: 0.9rem;
+}
+
+.book-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.9rem;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.book-row:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.book-row__title {
+  font-weight: 700;
+}
+
+.book-row__author {
+  color: #94a3b8;
+}
+
+.book-row__price {
+  white-space: nowrap;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 1rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.15);
+}
+
+.summary-row--total {
+  font-size: 1.1rem;
+}
+
+.form-grid {
+  display: grid;
+  gap: 0.95rem;
+}
+
+.field {
+  display: grid;
+  gap: 0.45rem;
+}
+
+.field__label {
+  font-size: 0.95rem;
+  font-weight: 600;
+}
+
+.field__input {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  background: rgba(15, 23, 42, 0.9);
+  color: #e2e8f0;
+}
+
+.field__input::placeholder {
+  color: #64748b;
+}
+
+.field__input:focus {
+  outline: 2px solid rgba(96, 165, 250, 0.6);
+  outline-offset: 2px;
+}
+
+.field__input:disabled {
+  opacity: 0.7;
+}
+
+.button {
+  width: fit-content;
+  padding: 0.8rem 1.2rem;
+  border: 0;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #082f49;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.button:hover:enabled {
+  background: #bfdbfe;
+}
+
+.button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button--primary {
+  background: linear-gradient(135deg, #60a5fa 0%, #818cf8 100%);
+  color: #f8fafc;
+}
+
+.button--primary:hover:enabled {
+  background: linear-gradient(135deg, #3b82f6 0%, #6366f1 100%);
+}
+
+.hint {
+  color: #94a3b8;
+  font-size: 0.92rem;
+}
+
+.message {
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+}
+
+.message--success {
+  background: rgba(30, 41, 59, 0.75);
+  color: #bfdbfe;
+}
+
+.message--error {
+  background: rgba(127, 29, 29, 0.45);
+  color: #fecaca;
+}
+
+.status-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.status-chip {
+  padding: 0.65rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(30, 41, 59, 0.75);
+  color: #cbd5e1;
+}
+
+.status-chip--ready {
+  background: rgba(22, 101, 52, 0.65);
+  color: #dcfce7;
+}
+
+.order-action {
+  display: grid;
+  gap: 0.75rem;
+}
+
+@media (max-width: 860px) {
+  .app-shell {
+    width: min(100% - 1rem, 1120px);
+    padding-top: 1rem;
+  }
+
+  .checkout-layout {
+    grid-template-columns: 1fr;
+  }
+}
